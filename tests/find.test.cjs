@@ -20,3 +20,16 @@ test('shopping list hides stale, missing, mismatched, and future product referen
  assert.deepEqual(shoppingSets(rows,'Pokémon',now).map(x=>x.name),['ME05: Pitch Black']);
  assert.deepEqual(shoppingSets(rows,'Pokémon',Date.parse('2026-10-01T12:00:00Z')),[]);
 });
+
+test('Cicaboom catalog has exact edition and package matches without invented prices',()=>{
+ const catalog=require('../public/master-catalog.json');
+ const products=catalog.products.filter(p=>p.brand==='Cicaboom');
+ assert.equal(products.length,3);
+ for(const p of products){
+  const rows=catalog.chases.filter(c=>c.game===p.game&&c.set===p.set&&c.product===p.name);
+  assert.ok(rows.length>=5,p.set);
+  assert.equal(p.maxBuy,null);
+  assert.equal(p.market,null);
+  assert.ok(rows.every(c=>c.market===null));
+ }
+});
