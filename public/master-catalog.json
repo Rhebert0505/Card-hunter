@@ -1129,6 +1129,126 @@
       "reason": "Retail-exclusive Glass Canvas. Raw sold values and pull economics unverified.",
       "date": "2026-12-09",
       "source": "https://ripped.topps.com/2026-topps-chrome-update-series-baseball-which-box-is-best/"
+    },
+    {
+      "master": true,
+      "game": "Riftbound",
+      "set": "Origins",
+      "name": "Booster display — 24 packs",
+      "rating": "GREEN",
+      "msrp": 119.99,
+      "market": 151,
+      "maxBuy": 120,
+      "reason": "OGN; English sealed. Look for signature (*) and overnumbered cards; market estimates from prior guide, not independently reverified. Avoid loose packs and mystery boxes.",
+      "date": "2026-12-09"
+    },
+    {
+      "master": true,
+      "game": "Riftbound",
+      "set": "Origins",
+      "name": "Sleeved booster — single pack",
+      "rating": "GREEN",
+      "msrp": 4.99,
+      "market": null,
+      "maxBuy": 6,
+      "reason": "OGN; English sealed. Look for signature (*) and overnumbered cards; market estimates from prior guide, not independently reverified. Avoid loose packs and mystery boxes.",
+      "date": "2026-12-09"
+    },
+    {
+      "master": true,
+      "game": "Riftbound",
+      "set": "Spiritforged",
+      "name": "Booster display — 24 packs",
+      "rating": "GREEN",
+      "msrp": 119.99,
+      "market": 164,
+      "maxBuy": 120,
+      "reason": "SFD; English sealed. Look for signature (*) and overnumbered cards; market estimates from prior guide, not independently reverified. Avoid loose packs and mystery boxes.",
+      "date": "2026-12-09"
+    },
+    {
+      "master": true,
+      "game": "Riftbound",
+      "set": "Spiritforged",
+      "name": "Sleeved booster — single pack",
+      "rating": "GREEN",
+      "msrp": 4.99,
+      "market": null,
+      "maxBuy": 6,
+      "reason": "SFD; English sealed. Look for signature (*) and overnumbered cards; market estimates from prior guide, not independently reverified. Avoid loose packs and mystery boxes.",
+      "date": "2026-12-09"
+    },
+    {
+      "master": true,
+      "game": "Riftbound",
+      "set": "Unleashed",
+      "name": "Booster display — 24 packs",
+      "rating": "GREEN",
+      "msrp": 119.99,
+      "market": 160,
+      "maxBuy": 120,
+      "reason": "UNL; English sealed. Look for signature (*) and overnumbered cards; Ultimate Rare chase; market estimates from prior guide, not independently reverified. Avoid loose packs and mystery boxes.",
+      "date": "2026-12-09"
+    },
+    {
+      "master": true,
+      "game": "Riftbound",
+      "set": "Unleashed",
+      "name": "Sleeved booster — single pack",
+      "rating": "GREEN",
+      "msrp": 4.99,
+      "market": null,
+      "maxBuy": 6,
+      "reason": "UNL; English sealed. Look for signature (*) and overnumbered cards; Ultimate Rare chase; market estimates from prior guide, not independently reverified. Avoid loose packs and mystery boxes.",
+      "date": "2026-12-09"
+    },
+    {
+      "master": true,
+      "game": "Riftbound",
+      "set": "Vendetta",
+      "name": "Booster display — 24 packs",
+      "rating": "YELLOW",
+      "msrp": 119.99,
+      "market": 115,
+      "maxBuy": 95,
+      "reason": "VEN; English sealed. Look for signature (*) and overnumbered cards; market estimates from prior guide, not independently reverified. Avoid loose packs and mystery boxes.",
+      "date": "2026-12-09"
+    },
+    {
+      "master": true,
+      "game": "Riftbound",
+      "set": "Vendetta",
+      "name": "Sleeved booster — single pack",
+      "rating": "YELLOW",
+      "msrp": 4.99,
+      "market": null,
+      "maxBuy": 4,
+      "reason": "VEN; English sealed. Look for signature (*) and overnumbered cards; market estimates from prior guide, not independently reverified. Avoid loose packs and mystery boxes.",
+      "date": "2026-12-09"
+    },
+    {
+      "master": true,
+      "game": "Riftbound",
+      "set": "Radiance",
+      "name": "Booster display — 24 packs",
+      "rating": "YELLOW",
+      "msrp": 119.99,
+      "market": 94,
+      "maxBuy": 85,
+      "reason": "RAD; English sealed. Look for signature (*) and overnumbered cards; Ultimate Rare chase; market estimates from prior guide, not independently reverified. Avoid loose packs and mystery boxes.",
+      "date": "2026-12-09"
+    },
+    {
+      "master": true,
+      "game": "Riftbound",
+      "set": "Radiance",
+      "name": "Sleeved booster — single pack",
+      "rating": "YELLOW",
+      "msrp": 4.99,
+      "market": null,
+      "maxBuy": 4,
+      "reason": "RAD; English sealed. Look for signature (*) and overnumbered cards; Ultimate Rare chase; market estimates from prior guide, not independently reverified. Avoid loose packs and mystery boxes.",
+      "date": "2026-12-09"
     }
   ],
   "chases": [
@@ -1958,6 +2078,436 @@
       "product": "Booster display",
       "market": null,
       "source": "https://gamertagmythras.com/blog/naruto-tcg/naruto-mythos-tcg-shinobi-shiren-set-2"
+    },
+    {
+      "game": "Riftbound",
+      "set": "Origins",
+      "name": "Ahri – Nine-Tailed Fox",
+      "number": "303*/298",
+      "product": "English booster display or sleeved booster",
+      "market": 4331,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Origins",
+      "name": "Kai'Sa – Daughter of the Void",
+      "number": "299*/298",
+      "product": "English booster display or sleeved booster",
+      "market": 3837,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Origins",
+      "name": "Jinx – Loose Cannon",
+      "number": "301*/298",
+      "product": "English booster display or sleeved booster",
+      "market": 1779,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Origins",
+      "name": "Miss Fortune – Bounty Hunter",
+      "number": "309*/298",
+      "product": "English booster display or sleeved booster",
+      "market": 1569,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Origins",
+      "name": "Lee Sin – Blind Monk",
+      "number": "304*/298",
+      "product": "English booster display or sleeved booster",
+      "market": 1360,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Origins",
+      "name": "Teemo – Swift Scout",
+      "number": "307*/298",
+      "product": "English booster display or sleeved booster",
+      "market": 1223,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Origins",
+      "name": "Leona – Radiant Dawn",
+      "number": "306*/298",
+      "product": "English booster display or sleeved booster",
+      "market": 922,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Origins",
+      "name": "Yasuo – Unforgiven",
+      "number": "305*/298",
+      "product": "English booster display or sleeved booster",
+      "market": 903,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Origins",
+      "name": "Volibear – Relentless Storm",
+      "number": "300*/298",
+      "product": "English booster display or sleeved booster",
+      "market": 838,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Origins",
+      "name": "Sett – The Boss",
+      "number": "310*/298",
+      "product": "English booster display or sleeved booster",
+      "market": 700,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Spiritforged",
+      "name": "Ahri – Inquisitive",
+      "number": "227*/221",
+      "product": "English booster display or sleeved booster",
+      "market": 5708,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Spiritforged",
+      "name": "Irelia – Fervent",
+      "number": "225*/221",
+      "product": "English booster display or sleeved booster",
+      "market": 1777,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Spiritforged",
+      "name": "Vayne – Hunter",
+      "number": "223*/221",
+      "product": "English booster display or sleeved booster",
+      "market": 1335,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Spiritforged",
+      "name": "Soraka – Wanderer",
+      "number": "239*/221",
+      "product": "English booster display or sleeved booster",
+      "market": 905,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Unleashed",
+      "name": "Baron Nashor – Ultimate",
+      "number": "238/219",
+      "product": "English booster display or sleeved booster",
+      "market": 1981,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Unleashed",
+      "name": "Diana – Scorn of the Moon",
+      "number": "234*/219",
+      "product": "English booster display or sleeved booster",
+      "market": 1549,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Unleashed",
+      "name": "LeBlanc – Deceiver",
+      "number": "235*/219",
+      "product": "English booster display or sleeved booster",
+      "market": 989,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Unleashed",
+      "name": "Vex – Gloomist",
+      "number": "232*/219",
+      "product": "English booster display or sleeved booster",
+      "market": 661,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Unleashed",
+      "name": "Vi – Piltover Enforcer",
+      "number": "229*/219",
+      "product": "English booster display or sleeved booster",
+      "market": 654,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Unleashed",
+      "name": "Jhin – Virtuoso",
+      "number": "226*/219",
+      "product": "English booster display or sleeved booster",
+      "market": 628,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Unleashed",
+      "name": "Pyke – Bloodharbor Ripper",
+      "number": "228*/219",
+      "product": "English booster display or sleeved booster",
+      "market": 601,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Unleashed",
+      "name": "Rengar – Pridestalker",
+      "number": "227*/219",
+      "product": "English booster display or sleeved booster",
+      "market": 593,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Unleashed",
+      "name": "Lillia – Bashful Bloom",
+      "number": "230*/219",
+      "product": "English booster display or sleeved booster",
+      "market": 523,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Unleashed",
+      "name": "Kha'Zix – Voidreaver",
+      "number": "236*/219",
+      "product": "English booster display or sleeved booster",
+      "market": 454,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Vendetta",
+      "name": "Akali – Rogue Assassin",
+      "number": "189*/166",
+      "product": "English booster display or sleeved booster",
+      "market": 3160,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Vendetta",
+      "name": "Jayce – Defender of Tomorrow",
+      "number": "194*/166",
+      "product": "English booster display or sleeved booster",
+      "market": 1131,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Vendetta",
+      "name": "Zed – Master of Shadows",
+      "number": "191*/166",
+      "product": "English booster display or sleeved booster",
+      "market": 1107,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Vendetta",
+      "name": "Kennen – Heart of the Tempest",
+      "number": "197*/166",
+      "product": "English booster display or sleeved booster",
+      "market": 1040,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Vendetta",
+      "name": "Mel – Soul's Reflection",
+      "number": "195*/166",
+      "product": "English booster display or sleeved booster",
+      "market": 893,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Vendetta",
+      "name": "Nasus – Curator of the Sands",
+      "number": "192*/166",
+      "product": "English booster display or sleeved booster",
+      "market": 497,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Vendetta",
+      "name": "Shen – Eye of Twilight",
+      "number": "193*/166",
+      "product": "English booster display or sleeved booster",
+      "market": 463,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Vendetta",
+      "name": "Ambessa – Matriarch of War",
+      "number": "196*/166",
+      "product": "English booster display or sleeved booster",
+      "market": 398,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Vendetta",
+      "name": "Akali – Overnumbered",
+      "number": "189/166",
+      "product": "English booster display or sleeved booster",
+      "market": 333,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Radiance",
+      "name": "Riven – The Exile",
+      "number": "173*/167",
+      "product": "English booster display or sleeved booster",
+      "market": 998,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Radiance",
+      "name": "Evelynn – Agony's Embrace",
+      "number": "175*/167",
+      "product": "English booster display or sleeved booster",
+      "market": 894,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Radiance",
+      "name": "Seraphine – Starry-Eyed Songstress",
+      "number": "174*/167",
+      "product": "English booster display or sleeved booster",
+      "market": 836,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Radiance",
+      "name": "Mordekaiser – Iron Revenant",
+      "number": "170*/167",
+      "product": "English booster display or sleeved booster",
+      "market": 611,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Radiance",
+      "name": "Ziggs – Hexplosives Expert",
+      "number": "169*/167",
+      "product": "English booster display or sleeved booster",
+      "market": 605,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Radiance",
+      "name": "Ezreal – Dashing",
+      "number": "180*/167",
+      "product": "English booster display or sleeved booster",
+      "market": 489,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Radiance",
+      "name": "Kayn – Unleashed",
+      "number": "182*/167",
+      "product": "English booster display or sleeved booster",
+      "market": 477,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Radiance",
+      "name": "Orianna – Lady of Clockwork",
+      "number": "171*/167",
+      "product": "English booster display or sleeved booster",
+      "market": 476,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Radiance",
+      "name": "Ekko – Boy Who Shattered Time",
+      "number": "168*/167",
+      "product": "English booster display or sleeved booster",
+      "market": 445,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
+    },
+    {
+      "game": "Riftbound",
+      "set": "Radiance",
+      "name": "Packed Amphitheater – Ultimate",
+      "number": "184/167",
+      "product": "English booster display or sleeved booster",
+      "market": 379,
+      "date": "2026-12-09",
+      "note": "Prior guide estimate; verify completed sales before buying or selling."
     }
   ]
 }
