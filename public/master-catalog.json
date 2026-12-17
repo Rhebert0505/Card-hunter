@@ -1249,6 +1249,30 @@
       "maxBuy": 4,
       "reason": "RAD; English sealed. Look for signature (*) and overnumbered cards; Ultimate Rare chase; market estimates from prior guide, not independently reverified. Avoid loose packs and mystery boxes.",
       "date": "2026-12-09"
+    },
+    {
+      "master": true,
+      "game": "Sports Cards",
+      "set": "2026–27 Topps Hoops Basketball",
+      "name": "Mega Box — 12 packs × 6 cards",
+      "rating": "RESEARCH",
+      "msrp": 59.99,
+      "market": 64.99,
+      "maxBuy": null,
+      "date": "2026-12-17",
+      "reason": "Dec 17 release; market reference is sold-out retailer asking price, not completed sales. Raw chase economics unverified."
+    },
+    {
+      "master": true,
+      "game": "Sports Cards",
+      "set": "2026–27 Topps Hoops Basketball",
+      "name": "Hanger Box — 1 pack × 20 cards",
+      "rating": "RESEARCH",
+      "msrp": 14.99,
+      "market": 19.99,
+      "maxBuy": null,
+      "date": "2026-12-17",
+      "reason": "Dec 17 release; market reference is sold-out retailer asking price, not completed sales. Raw chase economics unverified."
     }
   ],
   "chases": [
